@@ -5,8 +5,8 @@
 The Day, günlük planlarla takvim tasarımını bir araya getirir. Ay, hafta ve gün görünümlerinde etkinlikleri düzenleyebilir, Keşfet’te hazır tasarımlara göz atabilir ve beğendiğin tasarımları koleksiyonuna ekleyebilirsin.
 
 <p>
-  <img src="01_takvim.png" width="240" alt="The Day aylık takvimi ve günlük etkinlikler">
-  <img src="03_tasarimlar.png" width="240" alt="The Day Keşfet ekranındaki widget tasarımları">
+  <img src="gorseller/01_takvim.png" width="240" alt="The Day aylık takvimi ve günlük etkinlikler">
+  <img src="gorseller/03_tasarimlar.png" width="240" alt="The Day Keşfet ekranındaki widget tasarımları">
 </p>
 
 ## Neler yapılabilir?
@@ -15,6 +15,8 @@ The Day, günlük planlarla takvim tasarımını bir araya getirir. Ay, hafta ve
 - 250 tasarımdan oluşan galeri, kayıtlı koleksiyon ve küçük, orta veya büyük widget önizlemeleri.
 - Takvim başlığına fotoğraf ekleme, konumlandırma ve kırpma.
 - Cihaz takviminden veya ICS dosyasından tek seferlik aktarım.
+
+[Beş ekran görüntüsünün tamamı](gorseller/)
 
 ## Yerel demo
 
